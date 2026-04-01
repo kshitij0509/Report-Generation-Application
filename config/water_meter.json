@@ -1,0 +1,122 @@
+{
+    "_id": "69ae9ebf712e0a1798b842f6",
+    "devID": "WATER_METER_DEMO",
+    "devName": "Water Meter 1",
+    "devTypeName": "Water Meter",
+    "unit": {
+        "Water Reading": [
+            "m3"
+        ],
+        "Flow Rate": [
+            "m3/h"
+        ],
+        "Temperature": [
+            "C"
+        ],
+        "Pressure": [
+            "bar"
+        ]
+    },
+    "unitSelected": {
+        "Water Reading": "m3",
+        "Flow Rate": "m3/h",
+        "Temperature": "C",
+        "Pressure": "bar"
+    },
+    "params": {
+        "Water Reading": [
+            {
+                "paramName": "m",
+                "paramValue": "1"
+            },
+            {
+                "paramName": "c",
+                "paramValue": "0"
+            },
+            {
+                "paramName": "min",
+                "paramValue": "0"
+            },
+            {
+                "paramName": "max",
+                "paramValue": "100000"
+            }
+        ],
+        "Flow Rate": [
+            {
+                "paramName": "m",
+                "paramValue": "1"
+            },
+            {
+                "paramName": "c",
+                "paramValue": "0"
+            },
+            {
+                "paramName": "min",
+                "paramValue": "0"
+            },
+            {
+                "paramName": "max",
+                "paramValue": "1000"
+            }
+        ],
+        "Temperature": [
+            {
+                "paramName": "m",
+                "paramValue": "1"
+            },
+            {
+                "paramName": "c",
+                "paramValue": "0"
+            },
+            {
+                "paramName": "min",
+                "paramValue": "-20"
+            },
+            {
+                "paramName": "max",
+                "paramValue": "100"
+            }
+        ],
+        "Pressure": [
+            {
+                "paramName": "m",
+                "paramValue": "1"
+            },
+            {
+                "paramName": "c",
+                "paramValue": "0"
+            },
+            {
+                "paramName": "min",
+                "paramValue": "0"
+            },
+            {
+                "paramName": "max",
+                "paramValue": "16"
+            }
+        ]
+    },
+    "sensors": [
+        {
+            "sensorId": "Water Reading",
+            "sensorName": "Total Water Consumption",
+            "globalName": "Water Reading"
+        },
+        {
+            "sensorId": "Flow Rate",
+            "sensorName": "Current Flow Rate",
+            "globalName": "Flow Rate"
+        },
+        {
+            "sensorId": "Temperature",
+            "sensorName": "Liquid Temperature",
+            "globalName": "Temperature"
+        },
+        {
+            "sensorId": "Pressure",
+            "sensorName": "Inlet Pressure",
+            "globalName": "Pressure"
+        }
+    ]
+}
